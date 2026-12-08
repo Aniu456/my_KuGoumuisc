@@ -1,4 +1,5 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:flutter_riverpod/legacy.dart';
 import '../../core/providers/provider_manager.dart';
 import '../../data/models/models.dart';
 import '../../data/repositories/music_repository.dart';

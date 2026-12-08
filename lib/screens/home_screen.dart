@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:flutter_riverpod/legacy.dart';
 import '../shared/widgets/mini_player.dart';
 import 'recommendation_screen.dart';
 import 'search_screen.dart';

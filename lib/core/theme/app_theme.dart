@@ -44,7 +44,7 @@ class AppTheme {
     ),
 
     /// 定义 Card 组件的主题
-    cardTheme: CardTheme(
+    cardTheme: CardThemeData(
       /// 设置内容超出裁剪时的行为为抗锯齿
       clipBehavior: Clip.antiAlias,
 
@@ -98,7 +98,7 @@ class AppTheme {
     ),
 
     /// 定义 Card 组件的主题
-    cardTheme: CardTheme(
+    cardTheme: CardThemeData(
       /// 设置内容超出裁剪时的行为为抗锯齿
       clipBehavior: Clip.antiAlias,
 
