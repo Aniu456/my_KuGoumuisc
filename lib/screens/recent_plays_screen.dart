@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../data/models/play_song_info.dart';
 import '../core/providers/provider_manager.dart';
@@ -276,6 +276,7 @@ class _RecentPlaysScreenState extends ConsumerState<RecentPlaysScreen> {
       }
     } catch (e) {
       print('播放歌曲失败: $e');
+      if (!mounted) return;
       ScaffoldMessenger.of(context).showSnackBar(
         SnackBar(content: Text('播放失败: $e')),
       );

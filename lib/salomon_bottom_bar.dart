@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class SalomonBottomBar extends StatelessWidget {
   /// A bottom bar that faithfully follows the design by Aurélien Salomon
@@ -79,17 +79,17 @@ class SalomonBottomBar extends StatelessWidget {
 
                 return Material(
                   color: Color.lerp(
-                      selectedColor.withOpacity(0.0),
-                      selectedColor.withOpacity(selectedColorOpacity ?? 0.1),
+                      selectedColor.withValues(alpha: 0.0),
+                      selectedColor.withValues(alpha: selectedColorOpacity ?? 0.1),
                       t),
                   shape: itemShape,
                   child: InkWell(
                     onTap: () => onTap?.call(items.indexOf(item)),
                     customBorder: itemShape,
-                    focusColor: selectedColor.withOpacity(0.1),
-                    highlightColor: selectedColor.withOpacity(0.1),
-                    splashColor: selectedColor.withOpacity(0.1),
-                    hoverColor: selectedColor.withOpacity(0.1),
+                    focusColor: selectedColor.withValues(alpha: 0.1),
+                    highlightColor: selectedColor.withValues(alpha: 0.1),
+                    splashColor: selectedColor.withValues(alpha: 0.1),
+                    hoverColor: selectedColor.withValues(alpha: 0.1),
                     child: Padding(
                       padding: itemPadding -
                           EdgeInsets.only(right: itemPadding.right * t),
@@ -122,7 +122,7 @@ class SalomonBottomBar extends StatelessWidget {
                                   child: DefaultTextStyle(
                                     style: TextStyle(
                                       color: Color.lerp(
-                                          selectedColor.withOpacity(0.0),
+                                          selectedColor.withValues(alpha: 0.0),
                                           selectedColor,
                                           t),
                                       fontWeight: FontWeight.w600,

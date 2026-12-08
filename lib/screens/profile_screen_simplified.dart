@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../shared/widgets/custom_dialog.dart';
@@ -160,11 +160,13 @@ class _ProfileScreenSimplifiedState
                       .read(ProviderManager.authControllerProvider)
                       .logout();
                   ref.invalidate(ProviderManager.isLoggedInProvider);
+                  if (!context.mounted) return;
                   // 可以在这里添加退出成功后的导航或其他操作，如果需要的话
                   ScaffoldMessenger.of(context).showSnackBar(
                     SnackBar(content: Text('退出登录成功')),
                   );
                 } catch (e) {
+                  if (!context.mounted) return;
                   ScaffoldMessenger.of(context).showSnackBar(
                     SnackBar(content: Text('退出登录失败: $e')),
                   );

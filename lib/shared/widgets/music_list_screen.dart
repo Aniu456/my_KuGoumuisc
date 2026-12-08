@@ -1,9 +1,9 @@
 import 'dart:async';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../../data/models/play_song_info.dart';
 import '../../core/providers/provider_manager.dart';
-import '../../hooks/getTitle_ArtistName.dart';
+import '../../hooks/get_title_artist_name.dart';
 import '../../services/player_service.dart';
 import '../../services/storage/cache_manager.dart';
 import '../../utils/image_utils.dart';
@@ -587,7 +587,7 @@ class _MusicListScreenState extends ConsumerState<MusicListScreen> {
                       padding: const EdgeInsets.symmetric(
                           horizontal: 8.0, vertical: 2.0),
                       decoration: BoxDecoration(
-                        color: Theme.of(context).primaryColor.withOpacity(0.1),
+                        color: Theme.of(context).primaryColor.withValues(alpha: 0.1),
                         borderRadius: BorderRadius.circular(4.0),
                       ),
                       child: Row(
@@ -629,7 +629,7 @@ class _MusicListScreenState extends ConsumerState<MusicListScreen> {
                   //   );
                   // }
                 } catch (e) {
-                  if (mounted) {
+                  if (context.mounted) {
                     ScaffoldMessenger.of(context).showSnackBar(
                       SnackBar(content: Text('播放失败: $e')),
                     );

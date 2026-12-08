@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart'; // 导入 Flutter 提供的 Material UI 库，包含了构建用户界面的基本组件和主题。
+import 'package:material_ui/material_ui.dart'; // 导入 Flutter 提供的 Material UI 库，包含了构建用户界面的基本组件和主题。
 import 'package:flutter_riverpod/flutter_riverpod.dart'; // 导入 Riverpod 状态管理库，用于在应用程序中管理和共享状态。
 import 'package:shared_preferences/shared_preferences.dart'; // 导入 shared_preferences 插件，用于在本地存储简单的键值对数据。
 
@@ -45,6 +45,13 @@ class MyApp extends ConsumerWidget {
       themeMode: ThemeMode.system, // 设置应用程序的主题模式为系统模式，即跟随设备的系统主题设置。
       routerConfig: router, // 将之前获取的路由配置应用到 MaterialApp.router。
       debugShowCheckedModeBanner: false, // 设置是否显示右上角的调试模式标签，这里设置为 false 不显示。
+      // 仍依赖 package:flutter/material.dart 的插件（如 go_router）需要这层桥接才能读到主题。
+      builder: (context, child) {
+        // ignore: deprecated_member_use
+        return MaterialUiCompatibilityBridge(
+          child: child ?? const SizedBox.shrink(),
+        );
+      },
     );
   }
 }

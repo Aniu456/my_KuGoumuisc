@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'dart:async';
 import 'package:scrollable_positioned_list/scrollable_positioned_list.dart';
@@ -152,7 +152,7 @@ class _LyricWidgetState extends ConsumerState<LyricWidget>
       height: 1.8,
     );
     final TextStyle normalStyle = TextStyle(
-      color: Colors.black.withOpacity(0.65), // 保持兼容性，不修改为 withAlpha
+      color: Colors.black.withValues(alpha: 0.65),
       fontSize: 17.0,
       fontWeight: FontWeight.normal,
       height: 1.8,

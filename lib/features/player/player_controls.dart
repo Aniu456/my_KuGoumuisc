@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../../core/providers/provider_manager.dart';
 import '../../services/player_service.dart';
@@ -299,6 +299,8 @@ class PlayerControlSection extends StatelessWidget {
           PlayerControls(accentColor: accentColor),
 
           // 下一首歌曲提示卡片
+          // hive_generator 2.0.1 绑定的 analyzer 6 无法解析空感知集合元素。
+          // ignore: use_null_aware_elements
           if (nextSongCard != null) nextSongCard!,
         ],
       ),

@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'lyric_utils.dart'; // Import utility functions & LyricLine
 import '../../data/models/play_song_info.dart';

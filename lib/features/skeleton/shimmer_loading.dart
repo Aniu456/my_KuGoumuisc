@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// 骨架屏加载效果组件，用于在内容加载时提供视觉反馈。
 class ShimmerLoading extends StatefulWidget {
