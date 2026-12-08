@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// 全屏加载指示器
 /// 显示一个半透明背景和加载动画
@@ -19,7 +19,7 @@ class LoadingIndicator extends StatelessWidget {
     final theme = Theme.of(context);
 
     return Container(
-      color: backgroundColor ?? Colors.black.withOpacity(0.3),
+      color: backgroundColor ?? Colors.black.withValues(alpha: 0.3),
       width: double.infinity,
       height: double.infinity,
       child: Center(

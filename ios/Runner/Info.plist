@@ -43,6 +43,12 @@
 	</array>
 	<key>CADisableMinimumFrameDurationOnPhone</key>
 	<true/>
+	<!-- API 默认是 http://116.62.157.22。ATS 的 NSExceptionDomains 不接受 IP，明文访问该主机必须打开 NSAllowsArbitraryLoads。酷狗歌曲地址也可能是 HTTP。 -->
+	<key>NSAppTransportSecurity</key>
+	<dict>
+		<key>NSAllowsArbitraryLoads</key>
+		<true/>
+	</dict>
 	<key>UIApplicationSupportsIndirectInputEvents</key>
 	<true/>
 </dict>

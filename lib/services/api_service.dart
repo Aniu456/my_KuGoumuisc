@@ -6,8 +6,12 @@ import 'storage/cache_manager.dart';
 
 /// API服务类
 class ApiService {
-  // 服务器基础URL
-  static const String baseUrl = 'http://8.148.7.143:3000';
+  /// 与桌面端 tuting_player 相同的 API 根地址。
+  /// 构建时可用 `--dart-define=API_BASE_URL=...` 覆盖。
+  static const String baseUrl = String.fromEnvironment(
+    'API_BASE_URL',
+    defaultValue: 'http://116.62.157.22',
+  );
   // 缓存键名
   static const String _playlistsCacheKey = 'playlists_cache';
   static const String _recentSongsCacheKey = 'recent_songs_cache';
@@ -352,7 +356,7 @@ class ApiService {
     bool forceRefresh = false,
   }) async {
     // 生成缓存键
-    final cacheKey = '${globalCollectionId}_${page}_${pageSize}';
+    final cacheKey = '${globalCollectionId}_${page}_$pageSize';
 
     // 如果不强制刷新，尝试从缓存获取
     if (!forceRefresh) {
@@ -484,8 +488,9 @@ class ApiService {
               : null;
 
           if (urls?.isNotEmpty == true) return urls!.first.toString();
-          if (backupUrls?.isNotEmpty == true)
+          if (backupUrls?.isNotEmpty == true) {
             return backupUrls!.first.toString();
+          }
 
           throw Exception('无法获取歌曲播放地址');
         },

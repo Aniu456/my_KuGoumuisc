@@ -278,7 +278,7 @@ class CacheManager {
   /// 清除特定类型的所有缓存
   Future<void> clearCacheByType(CacheType type) async {
     final keys = await _getAllCacheKeys();
-    final prefix = type.toString().split('.').last + '_';
+    final prefix = '${type.toString().split('.').last}_';
 
     for (final key in keys) {
       if (key.startsWith(prefix)) {
@@ -444,7 +444,7 @@ class CacheManager {
     final stats = <String, int>{};
 
     for (final type in CacheType.values) {
-      final prefix = type.toString().split('.').last + '_';
+      final prefix = '${type.toString().split('.').last}_';
       stats[type.toString()] =
           keys.where((key) => key.startsWith(prefix)).length;
     }

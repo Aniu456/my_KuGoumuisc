@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import '../../data/models/play_song_info.dart';
 import '../../utils/image_utils.dart';
 
@@ -43,7 +43,7 @@ class AlbumCover extends StatelessWidget {
                 borderRadius: BorderRadius.circular(12),
                 boxShadow: [
                   BoxShadow(
-                    color: Colors.grey.withOpacity(0.3),
+                    color: Colors.grey.withValues(alpha: 0.3),
                     blurRadius: 20,
                     spreadRadius: 2,
                     offset: const Offset(0, 10),
@@ -77,7 +77,7 @@ class AlbumCover extends StatelessWidget {
                                       width: 72,
                                       height: 72,
                                       decoration: BoxDecoration(
-                                        color: Colors.white.withOpacity(0.7),
+                                        color: Colors.white.withValues(alpha: 0.7),
                                         shape: BoxShape.circle,
                                       ),
                                       child: Icon(

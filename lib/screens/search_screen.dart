@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../core/providers/provider_manager.dart';
 import '../data/models/models.dart';
@@ -244,7 +244,7 @@ class _SearchScreenState extends ConsumerState<SearchScreen> {
               maxLines: 1,
               overflow: TextOverflow.ellipsis,
               style: TextStyle(
-                color: isPlaying ? Colors.pink.withOpacity(0.7) : Colors.grey[600],
+                color: isPlaying ? Colors.pink.withValues(alpha: 0.7) : Colors.grey[600],
                 fontSize: 12.0,
               ),
             ),
@@ -256,7 +256,7 @@ class _SearchScreenState extends ConsumerState<SearchScreen> {
                     padding: const EdgeInsets.symmetric(
                         horizontal: 8.0, vertical: 2.0),
                     decoration: BoxDecoration(
-                      color: Theme.of(context).primaryColor.withOpacity(0.1),
+                      color: Theme.of(context).primaryColor.withValues(alpha: 0.1),
                       borderRadius: BorderRadius.circular(4.0),
                     ),
                     child: Row(

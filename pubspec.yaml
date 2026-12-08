@@ -36,6 +36,9 @@ dependencies:
   marquee: ^2.3.0
   intl: ^0.20.2
   scrollable_positioned_list: ^0.3.8
+  material_ui: ^1.13.0
+  # image_service 直接使用，不能只靠 cached_network_image 传递依赖。
+  flutter_cache_manager: ^3.4.1
 dev_dependencies:
   flutter_test:
     sdk: flutter

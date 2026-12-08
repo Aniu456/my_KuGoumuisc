@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// 全局对话框工具类
 /// 提供静态方法用于显示各种类型的对话框

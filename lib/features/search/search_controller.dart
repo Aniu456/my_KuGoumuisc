@@ -106,15 +106,18 @@ class SearchController extends StateNotifier<SearchState> {
       return;
     }
     // 避免重复搜索
-    if (keyword == state.keyword && state.status != SearchStatus.initial)
+    if (keyword == state.keyword && state.status != SearchStatus.initial) {
       return;
+    }
     await _doSearch(keyword, 1, isLoadMore: false);
   }
 
   Future<void> loadMore() async {
     if (!state.hasMore ||
         state.isLoadingMore ||
-        state.status != SearchStatus.success) return;
+        state.status != SearchStatus.success) {
+      return;
+    }
     await _doSearch(state.keyword, state.page + 1, isLoadMore: true);
   }
 

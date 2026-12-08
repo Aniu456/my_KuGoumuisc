@@ -7,7 +7,7 @@
         </trust-anchors>
     </base-config>
     <domain-config cleartextTrafficPermitted="true">
-        <domain includeSubdomains="true">8.148.7.143</domain>
+        <domain includeSubdomains="true">116.62.157.22</domain>
         <domain includeSubdomains="true">kugou.com</domain>
         <domain includeSubdomains="true">fsandroid.tx.kugou.com</domain>
         <domain includeSubdomains="true">fsmobile.kugou.com</domain>

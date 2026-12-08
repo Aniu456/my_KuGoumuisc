@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// 自定义Snackbar类，用于在应用中显示统一风格的Snackbar消息
 class AppSnackBar {

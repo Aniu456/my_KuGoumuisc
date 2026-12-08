@@ -1,9 +1,9 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../../core/providers/provider_manager.dart';
 import '../../data/models/play_song_info.dart';
 import '../../utils/image_utils.dart';
-import '../../hooks/getTitle_ArtistName.dart';
+import '../../hooks/get_title_artist_name.dart';
 
 class NextSongCard extends ConsumerWidget {
   final PlaySongInfo nextSongInfo;
@@ -25,7 +25,7 @@ class NextSongCard extends ConsumerWidget {
           borderRadius: BorderRadius.circular(12),
           boxShadow: [
             BoxShadow(
-              color: Colors.grey.withOpacity(0.15),
+              color: Colors.grey.withValues(alpha: 0.15),
               blurRadius: 10,
               spreadRadius: 1,
               offset: const Offset(0, 3),
@@ -71,7 +71,7 @@ class NextSongCard extends ConsumerWidget {
                             horizontal: 8, vertical: 2),
                         margin: const EdgeInsets.only(right: 6),
                         decoration: BoxDecoration(
-                          color: accentColor.withOpacity(0.1),
+                          color: accentColor.withValues(alpha: 0.1),
                           borderRadius: BorderRadius.circular(12),
                         ),
                         child: Text(
@@ -130,7 +130,7 @@ class NextSongCard extends ConsumerWidget {
               width: 42,
               height: 42,
               decoration: BoxDecoration(
-                color: accentColor.withOpacity(0.1),
+                color: accentColor.withValues(alpha: 0.1),
                 shape: BoxShape.circle,
               ),
               child: IconButton(
